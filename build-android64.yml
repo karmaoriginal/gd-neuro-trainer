@@ -1,0 +1,29 @@
+name: Build GD Neuro Trainer (Android64)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  build:
+    name: Android64
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: given
+          target: Android64
+          build-config: RelWithDebInfo
+
+      - name: Upload .geode package
+        uses: actions/upload-artifact@v7
+        with:
+          name: GDNeuroTrainer-Android64
+          path: ${{ steps.build.outputs.build-output }}
+          if-no-files-found: error

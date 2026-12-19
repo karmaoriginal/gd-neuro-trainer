@@ -1,0 +1,8 @@
+build/
+build-*/
+*.geode
+__pycache__/
+*.pyc
+trainer/checkpoints/
+trainer/logs/
+.DS_Store
