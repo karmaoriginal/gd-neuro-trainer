@@ -33,7 +33,7 @@ Geometry Dash + mod (C++)  --observaciones JSON-->  Termux: train.py (DQN)
    y reinicia Geometry Dash con Geode.
 
 > Versión objetivo: **GD 2.2091 / Geode v6.1.0 / Android64**.
-> Si tu GD es 2.2081, cambia en `mod.json` `"geode": "v5.11.2"` y
+> Si tu GD es 2.2081, cambia en `mod.json` `"geode": "5.11.2"` y
 > `"android": "2.2081"` y vuelve a compilar.
 
 ## 2. Entrenar (Termux)
